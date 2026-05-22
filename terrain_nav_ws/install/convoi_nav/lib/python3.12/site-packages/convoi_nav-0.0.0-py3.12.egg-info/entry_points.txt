@@ -1,0 +1,3 @@
+[console_scripts]
+gpt_v5 = convoi_nav.gpt_v5:main
+planner_spot = convoi_nav.planner_spot:main

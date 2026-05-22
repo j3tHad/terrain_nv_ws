@@ -1,0 +1,35 @@
+running egg_info
+creating ../../build/terrapn_nav/terrapn_nav.egg-info
+writing ../../build/terrapn_nav/terrapn_nav.egg-info/PKG-INFO
+writing dependency_links to ../../build/terrapn_nav/terrapn_nav.egg-info/dependency_links.txt
+writing entry points to ../../build/terrapn_nav/terrapn_nav.egg-info/entry_points.txt
+writing requirements to ../../build/terrapn_nav/terrapn_nav.egg-info/requires.txt
+writing top-level names to ../../build/terrapn_nav/terrapn_nav.egg-info/top_level.txt
+writing manifest file '../../build/terrapn_nav/terrapn_nav.egg-info/SOURCES.txt'
+reading manifest file '../../build/terrapn_nav/terrapn_nav.egg-info/SOURCES.txt'
+writing manifest file '../../build/terrapn_nav/terrapn_nav.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/pranavsai/terrain_nav_ws/build/terrapn_nav/build
+creating /home/pranavsai/terrain_nav_ws/build/terrapn_nav/build/lib
+creating /home/pranavsai/terrain_nav_ws/build/terrapn_nav/build/lib/terrapn_nav
+copying terrapn_nav/outdoor_dwa.py -> /home/pranavsai/terrain_nav_ws/build/terrapn_nav/build/lib/terrapn_nav
+copying terrapn_nav/__init__.py -> /home/pranavsai/terrain_nav_ws/build/terrapn_nav/build/lib/terrapn_nav
+running install
+running install_lib
+creating /home/pranavsai/terrain_nav_ws/install/terrapn_nav/lib/python3.12/site-packages/terrapn_nav
+copying /home/pranavsai/terrain_nav_ws/build/terrapn_nav/build/lib/terrapn_nav/outdoor_dwa.py -> /home/pranavsai/terrain_nav_ws/install/terrapn_nav/lib/python3.12/site-packages/terrapn_nav
+copying /home/pranavsai/terrain_nav_ws/build/terrapn_nav/build/lib/terrapn_nav/__init__.py -> /home/pranavsai/terrain_nav_ws/install/terrapn_nav/lib/python3.12/site-packages/terrapn_nav
+byte-compiling /home/pranavsai/terrain_nav_ws/install/terrapn_nav/lib/python3.12/site-packages/terrapn_nav/outdoor_dwa.py to outdoor_dwa.cpython-312.pyc
+byte-compiling /home/pranavsai/terrain_nav_ws/install/terrapn_nav/lib/python3.12/site-packages/terrapn_nav/__init__.py to __init__.cpython-312.pyc
+running install_data
+creating /home/pranavsai/terrain_nav_ws/install/terrapn_nav/share/ament_index
+creating /home/pranavsai/terrain_nav_ws/install/terrapn_nav/share/ament_index/resource_index
+creating /home/pranavsai/terrain_nav_ws/install/terrapn_nav/share/ament_index/resource_index/packages
+copying resource/terrapn_nav -> /home/pranavsai/terrain_nav_ws/install/terrapn_nav/share/ament_index/resource_index/packages
+copying package.xml -> /home/pranavsai/terrain_nav_ws/install/terrapn_nav/share/terrapn_nav
+running install_egg_info
+Copying ../../build/terrapn_nav/terrapn_nav.egg-info to /home/pranavsai/terrain_nav_ws/install/terrapn_nav/lib/python3.12/site-packages/terrapn_nav-0.0.0-py3.12.egg-info
+running install_scripts
+Installing outdoor_dwa script to /home/pranavsai/terrain_nav_ws/install/terrapn_nav/lib/terrapn_nav
+writing list of installed files to '/home/pranavsai/terrain_nav_ws/build/terrapn_nav/install.log'

@@ -1,0 +1,39 @@
+running egg_info
+creating ../../build/convoi_nav/convoi_nav.egg-info
+writing ../../build/convoi_nav/convoi_nav.egg-info/PKG-INFO
+writing dependency_links to ../../build/convoi_nav/convoi_nav.egg-info/dependency_links.txt
+writing entry points to ../../build/convoi_nav/convoi_nav.egg-info/entry_points.txt
+writing requirements to ../../build/convoi_nav/convoi_nav.egg-info/requires.txt
+writing top-level names to ../../build/convoi_nav/convoi_nav.egg-info/top_level.txt
+writing manifest file '../../build/convoi_nav/convoi_nav.egg-info/SOURCES.txt'
+reading manifest file '../../build/convoi_nav/convoi_nav.egg-info/SOURCES.txt'
+writing manifest file '../../build/convoi_nav/convoi_nav.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/pranavsai/terrain_nav_ws/build/convoi_nav/build
+creating /home/pranavsai/terrain_nav_ws/build/convoi_nav/build/lib
+creating /home/pranavsai/terrain_nav_ws/build/convoi_nav/build/lib/convoi_nav
+copying convoi_nav/gpt_v5.py -> /home/pranavsai/terrain_nav_ws/build/convoi_nav/build/lib/convoi_nav
+copying convoi_nav/__init__.py -> /home/pranavsai/terrain_nav_ws/build/convoi_nav/build/lib/convoi_nav
+copying convoi_nav/planner_spot.py -> /home/pranavsai/terrain_nav_ws/build/convoi_nav/build/lib/convoi_nav
+running install
+running install_lib
+creating /home/pranavsai/terrain_nav_ws/install/convoi_nav/lib/python3.12/site-packages/convoi_nav
+copying /home/pranavsai/terrain_nav_ws/build/convoi_nav/build/lib/convoi_nav/gpt_v5.py -> /home/pranavsai/terrain_nav_ws/install/convoi_nav/lib/python3.12/site-packages/convoi_nav
+copying /home/pranavsai/terrain_nav_ws/build/convoi_nav/build/lib/convoi_nav/__init__.py -> /home/pranavsai/terrain_nav_ws/install/convoi_nav/lib/python3.12/site-packages/convoi_nav
+copying /home/pranavsai/terrain_nav_ws/build/convoi_nav/build/lib/convoi_nav/planner_spot.py -> /home/pranavsai/terrain_nav_ws/install/convoi_nav/lib/python3.12/site-packages/convoi_nav
+byte-compiling /home/pranavsai/terrain_nav_ws/install/convoi_nav/lib/python3.12/site-packages/convoi_nav/gpt_v5.py to gpt_v5.cpython-312.pyc
+byte-compiling /home/pranavsai/terrain_nav_ws/install/convoi_nav/lib/python3.12/site-packages/convoi_nav/__init__.py to __init__.cpython-312.pyc
+byte-compiling /home/pranavsai/terrain_nav_ws/install/convoi_nav/lib/python3.12/site-packages/convoi_nav/planner_spot.py to planner_spot.cpython-312.pyc
+running install_data
+creating /home/pranavsai/terrain_nav_ws/install/convoi_nav/share/ament_index
+creating /home/pranavsai/terrain_nav_ws/install/convoi_nav/share/ament_index/resource_index
+creating /home/pranavsai/terrain_nav_ws/install/convoi_nav/share/ament_index/resource_index/packages
+copying resource/convoi_nav -> /home/pranavsai/terrain_nav_ws/install/convoi_nav/share/ament_index/resource_index/packages
+copying package.xml -> /home/pranavsai/terrain_nav_ws/install/convoi_nav/share/convoi_nav
+running install_egg_info
+Copying ../../build/convoi_nav/convoi_nav.egg-info to /home/pranavsai/terrain_nav_ws/install/convoi_nav/lib/python3.12/site-packages/convoi_nav-0.0.0-py3.12.egg-info
+running install_scripts
+Installing gpt_v5 script to /home/pranavsai/terrain_nav_ws/install/convoi_nav/lib/convoi_nav
+Installing planner_spot script to /home/pranavsai/terrain_nav_ws/install/convoi_nav/lib/convoi_nav
+writing list of installed files to '/home/pranavsai/terrain_nav_ws/build/convoi_nav/install.log'

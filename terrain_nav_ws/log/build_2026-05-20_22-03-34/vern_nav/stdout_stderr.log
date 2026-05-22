@@ -1,0 +1,19 @@
+running egg_info
+writing ../../build/vern_nav/vern_nav.egg-info/PKG-INFO
+writing dependency_links to ../../build/vern_nav/vern_nav.egg-info/dependency_links.txt
+writing entry points to ../../build/vern_nav/vern_nav.egg-info/entry_points.txt
+writing requirements to ../../build/vern_nav/vern_nav.egg-info/requires.txt
+writing top-level names to ../../build/vern_nav/vern_nav.egg-info/top_level.txt
+reading manifest file '../../build/vern_nav/vern_nav.egg-info/SOURCES.txt'
+writing manifest file '../../build/vern_nav/vern_nav.egg-info/SOURCES.txt'
+running build
+running build_py
+running install
+running install_lib
+running install_data
+running install_egg_info
+removing '/home/pranavsai/terrain_nav_ws/install/vern_nav/lib/python3.12/site-packages/vern_nav-0.0.0-py3.12.egg-info' (and everything under it)
+Copying ../../build/vern_nav/vern_nav.egg-info to /home/pranavsai/terrain_nav_ws/install/vern_nav/lib/python3.12/site-packages/vern_nav-0.0.0-py3.12.egg-info
+running install_scripts
+Installing dwa_costmap script to /home/pranavsai/terrain_nav_ws/install/vern_nav/lib/vern_nav
+writing list of installed files to '/home/pranavsai/terrain_nav_ws/build/vern_nav/install.log'

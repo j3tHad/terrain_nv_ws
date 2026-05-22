@@ -1,0 +1,2 @@
+[console_scripts]
+dwa_mlim = mim_nav.dwa_mlim:main

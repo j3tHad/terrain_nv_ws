@@ -1,0 +1,2 @@
+[console_scripts]
+outdoor_dwa = terrapn_nav.outdoor_dwa:main

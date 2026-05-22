@@ -1,0 +1,37 @@
+[1.318s] Invoking command in '/home/pranavsai/terrain_nav_ws/src/terrapn_nav': CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/pranavsai/terrain_nav_ws/build/terrapn_nav/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pranavsai/terrain_nav_ws/install/terrapn_nav/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/terrapn_nav build --build-base /home/pranavsai/terrain_nav_ws/build/terrapn_nav/build install --record /home/pranavsai/terrain_nav_ws/build/terrapn_nav/install.log --single-version-externally-managed install_data
+[1.642s] running egg_info
+[1.642s] creating ../../build/terrapn_nav/terrapn_nav.egg-info
+[1.665s] writing ../../build/terrapn_nav/terrapn_nav.egg-info/PKG-INFO
+[1.665s] writing dependency_links to ../../build/terrapn_nav/terrapn_nav.egg-info/dependency_links.txt
+[1.665s] writing entry points to ../../build/terrapn_nav/terrapn_nav.egg-info/entry_points.txt
+[1.665s] writing requirements to ../../build/terrapn_nav/terrapn_nav.egg-info/requires.txt
+[1.665s] writing top-level names to ../../build/terrapn_nav/terrapn_nav.egg-info/top_level.txt
+[1.665s] writing manifest file '../../build/terrapn_nav/terrapn_nav.egg-info/SOURCES.txt'
+[1.713s] reading manifest file '../../build/terrapn_nav/terrapn_nav.egg-info/SOURCES.txt'
+[1.713s] writing manifest file '../../build/terrapn_nav/terrapn_nav.egg-info/SOURCES.txt'
+[1.713s] running build
+[1.713s] running build_py
+[1.714s] creating /home/pranavsai/terrain_nav_ws/build/terrapn_nav/build
+[1.714s] creating /home/pranavsai/terrain_nav_ws/build/terrapn_nav/build/lib
+[1.714s] creating /home/pranavsai/terrain_nav_ws/build/terrapn_nav/build/lib/terrapn_nav
+[1.714s] copying terrapn_nav/outdoor_dwa.py -> /home/pranavsai/terrain_nav_ws/build/terrapn_nav/build/lib/terrapn_nav
+[1.714s] copying terrapn_nav/__init__.py -> /home/pranavsai/terrain_nav_ws/build/terrapn_nav/build/lib/terrapn_nav
+[1.714s] running install
+[1.723s] running install_lib
+[1.746s] creating /home/pranavsai/terrain_nav_ws/install/terrapn_nav/lib/python3.12/site-packages/terrapn_nav
+[1.746s] copying /home/pranavsai/terrain_nav_ws/build/terrapn_nav/build/lib/terrapn_nav/outdoor_dwa.py -> /home/pranavsai/terrain_nav_ws/install/terrapn_nav/lib/python3.12/site-packages/terrapn_nav
+[1.747s] copying /home/pranavsai/terrain_nav_ws/build/terrapn_nav/build/lib/terrapn_nav/__init__.py -> /home/pranavsai/terrain_nav_ws/install/terrapn_nav/lib/python3.12/site-packages/terrapn_nav
+[1.747s] byte-compiling /home/pranavsai/terrain_nav_ws/install/terrapn_nav/lib/python3.12/site-packages/terrapn_nav/outdoor_dwa.py to outdoor_dwa.cpython-312.pyc
+[1.754s] byte-compiling /home/pranavsai/terrain_nav_ws/install/terrapn_nav/lib/python3.12/site-packages/terrapn_nav/__init__.py to __init__.cpython-312.pyc
+[1.754s] running install_data
+[1.754s] creating /home/pranavsai/terrain_nav_ws/install/terrapn_nav/share/ament_index
+[1.755s] creating /home/pranavsai/terrain_nav_ws/install/terrapn_nav/share/ament_index/resource_index
+[1.755s] creating /home/pranavsai/terrain_nav_ws/install/terrapn_nav/share/ament_index/resource_index/packages
+[1.755s] copying resource/terrapn_nav -> /home/pranavsai/terrain_nav_ws/install/terrapn_nav/share/ament_index/resource_index/packages
+[1.755s] copying package.xml -> /home/pranavsai/terrain_nav_ws/install/terrapn_nav/share/terrapn_nav
+[1.755s] running install_egg_info
+[1.781s] Copying ../../build/terrapn_nav/terrapn_nav.egg-info to /home/pranavsai/terrain_nav_ws/install/terrapn_nav/lib/python3.12/site-packages/terrapn_nav-0.0.0-py3.12.egg-info
+[1.782s] running install_scripts
+[1.939s] Installing outdoor_dwa script to /home/pranavsai/terrain_nav_ws/install/terrapn_nav/lib/terrapn_nav
+[1.939s] writing list of installed files to '/home/pranavsai/terrain_nav_ws/build/terrapn_nav/install.log'
+[1.969s] Invoked command in '/home/pranavsai/terrain_nav_ws/src/terrapn_nav' returned '0': CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/pranavsai/terrain_nav_ws/build/terrapn_nav/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pranavsai/terrain_nav_ws/install/terrapn_nav/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/terrapn_nav build --build-base /home/pranavsai/terrain_nav_ws/build/terrapn_nav/build install --record /home/pranavsai/terrain_nav_ws/build/terrapn_nav/install.log --single-version-externally-managed install_data

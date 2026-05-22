@@ -1,0 +1,3 @@
+[console_scripts]
+dwa_costmap = vern_nav.dwa_costmap:main
+inference_v2 = vern_nav.inference_v2:main

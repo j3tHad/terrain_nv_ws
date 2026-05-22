@@ -1,0 +1,24 @@
+[1.183s] Invoking command in '/home/pranavsai/terrain_nav_ws/src/convoi_nav': CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/pranavsai/terrain_nav_ws/build/convoi_nav/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pranavsai/terrain_nav_ws/install/convoi_nav/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/convoi_nav build --build-base /home/pranavsai/terrain_nav_ws/build/convoi_nav/build install --record /home/pranavsai/terrain_nav_ws/build/convoi_nav/install.log --single-version-externally-managed install_data
+[1.430s] running egg_info
+[1.449s] writing ../../build/convoi_nav/convoi_nav.egg-info/PKG-INFO
+[1.449s] writing dependency_links to ../../build/convoi_nav/convoi_nav.egg-info/dependency_links.txt
+[1.449s] writing entry points to ../../build/convoi_nav/convoi_nav.egg-info/entry_points.txt
+[1.449s] writing requirements to ../../build/convoi_nav/convoi_nav.egg-info/requires.txt
+[1.449s] writing top-level names to ../../build/convoi_nav/convoi_nav.egg-info/top_level.txt
+[1.486s] reading manifest file '../../build/convoi_nav/convoi_nav.egg-info/SOURCES.txt'
+[1.486s] writing manifest file '../../build/convoi_nav/convoi_nav.egg-info/SOURCES.txt'
+[1.487s] running build
+[1.487s] running build_py
+[1.487s] running install
+[1.495s] running install_lib
+[1.514s] running install_data
+[1.514s] creating /home/pranavsai/terrain_nav_ws/install/convoi_nav/share/convoi_nav/launch
+[1.515s] copying launch/terrain_nav.launch.py -> /home/pranavsai/terrain_nav_ws/install/convoi_nav/share/convoi_nav/launch
+[1.515s] running install_egg_info
+[1.534s] removing '/home/pranavsai/terrain_nav_ws/install/convoi_nav/lib/python3.12/site-packages/convoi_nav-0.0.0-py3.12.egg-info' (and everything under it)
+[1.534s] Copying ../../build/convoi_nav/convoi_nav.egg-info to /home/pranavsai/terrain_nav_ws/install/convoi_nav/lib/python3.12/site-packages/convoi_nav-0.0.0-py3.12.egg-info
+[1.535s] running install_scripts
+[1.651s] Installing gpt_v5 script to /home/pranavsai/terrain_nav_ws/install/convoi_nav/lib/convoi_nav
+[1.651s] Installing planner_spot script to /home/pranavsai/terrain_nav_ws/install/convoi_nav/lib/convoi_nav
+[1.651s] writing list of installed files to '/home/pranavsai/terrain_nav_ws/build/convoi_nav/install.log'
+[1.691s] Invoked command in '/home/pranavsai/terrain_nav_ws/src/convoi_nav' returned '0': CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/pranavsai/terrain_nav_ws/build/convoi_nav/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pranavsai/terrain_nav_ws/install/convoi_nav/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/convoi_nav build --build-base /home/pranavsai/terrain_nav_ws/build/convoi_nav/build install --record /home/pranavsai/terrain_nav_ws/build/convoi_nav/install.log --single-version-externally-managed install_data
